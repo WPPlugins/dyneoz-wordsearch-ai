@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wordsearch-ai/faq",
+	"version": "0.3.11",
+	"title": "Wordsearch AI FAQ",
+	"category": "text",
+	"icon": "editor-help",
+	"description": "Questions and answers that AI tools can quote.",
+	"textdomain": "dyneoz-wordsearch-ai",
+	"attributes": {},
+	"supports": { "html": false },
+	"editorScript": "wordsearch-ai-editor"
+}

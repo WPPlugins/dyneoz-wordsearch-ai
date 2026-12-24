@@ -1,0 +1,1198 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de_DE\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16T21:45:26+00:00\n"
+"POT-Creation-Date: 2026-12-04T07:40:47+00:00\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+
+#. Plugin Name of the plugin
+#: dyneoz-wordsearch-ai.php:3
+msgid "Dyneoz Wordsearch AI: Get Found in AI Search"
+msgstr "Dyneoz Wordsearch AI: In der KI-Suche gefunden werden"
+
+#. Description of the plugin
+#: dyneoz-wordsearch-ai.php:4
+msgid "Make your WordPress business show up when customers ask ChatGPT, Perplexity or Google AI for recommendations. Free score, simple fixes, no coding."
+msgstr "Lassen Sie Ihr WordPress-Unternehmen erscheinen, wenn Kunden ChatGPT, Perplexity oder Google KI um Empfehlungen bitten. Kostenloser Score, einfache Korrekturen, kein Code."
+
+#. Author of the plugin
+#: dyneoz-wordsearch-ai.php:8
+msgid "Dyneoz LLC"
+msgstr "Dyneoz LLC"
+
+#. Author URI of the plugin
+#: dyneoz-wordsearch-ai.php:9
+msgid "https://dyneoz.com"
+msgstr "https://dyneoz.com"
+
+#: dyneoz-wordsearch-ai.php:25
+msgid "An older copy of Wordsearch AI (or Citedora) is still active. Deactivate and delete it. Your settings stay, unless you asked it to erase its data when deleted."
+msgstr "Eine ältere Kopie von Wordsearch AI (oder Citedora) ist noch aktiv. Deaktivieren und löschen Sie sie. Ihre Einstellungen bleiben erhalten, es sei denn, sie sollte beim Löschen ihre Daten entfernen."
+
+#: includes/class-api-client.php:51
+msgid "We couldn't reach Wordsearch AI. Try again in a few minutes."
+msgstr "Wordsearch AI ist nicht erreichbar. Versuchen Sie es in einigen Minuten erneut."
+
+#. translators: %s: time in seconds.
+#: includes/class-diagnostic.php:565
+#, php-format
+msgid "%s s"
+msgstr "%s s"
+
+#: includes/class-diagnostic.php:638
+msgid "AI tools can visit your site"
+msgstr "KI-Tools können Ihre Website besuchen"
+
+#: includes/class-diagnostic.php:639
+msgid "Your site is open to search engines"
+msgstr "Ihre Website ist für Suchmaschinen offen"
+
+#: includes/class-diagnostic.php:640
+msgid "Your server lets AI in"
+msgstr "Ihr Server lässt KI herein"
+
+#: includes/class-diagnostic.php:641
+msgid "AI can read your text"
+msgstr "Die KI kann Ihre Texte lesen"
+
+#: includes/class-diagnostic.php:642
+msgid "Your site says who you are"
+msgstr "Ihre Website sagt, wer Sie sind"
+
+#: includes/class-diagnostic.php:643
+msgid "AI can find all your pages"
+msgstr "KI findet alle Ihre Seiten"
+
+#: includes/class-diagnostic.php:644
+msgid "AI has an introduction to your business"
+msgstr "KI hat eine Vorstellung Ihres Unternehmens"
+
+#: includes/class-diagnostic.php:645
+msgid "Your site is secure"
+msgstr "Ihre Website ist sicher"
+
+#: includes/class-diagnostic.php:646
+msgid "Your pages are clear"
+msgstr "Ihre Seiten sind klar"
+
+#: includes/class-diagnostic.php:647
+msgid "Your content answers real questions"
+msgstr "Ihre Inhalte beantworten echte Fragen"
+
+#: includes/class-diagnostic.php:648
+msgid "Your contributors are identifiable"
+msgstr "Ihre Autoren sind erkennbar"
+
+#: includes/class-diagnostic.php:649
+msgid "Your site covers its topic in depth"
+msgstr "Ihre Website behandelt ihr Thema ausführlich"
+
+#: includes/class-diagnostic.php:650
+msgid "Your visuals are described"
+msgstr "Ihre Bilder sind beschriftet"
+
+#: includes/class-diagnostic.php:651
+msgid "Your brand is fully presented"
+msgstr "Ihre Marke ist vollständig vorgestellt"
+
+#: includes/class-diagnostic.php:652
+msgid "Google can quote your pages"
+msgstr "Google kann Ihre Seiten zitieren"
+
+#: includes/class-diagnostic.php:653
+msgid "Your site answers fast"
+msgstr "Ihre Website antwortet schnell"
+
+#: includes/class-diagnostic.php:664
+msgid "The page structure confuses AI"
+msgstr "Der Seitenaufbau verwirrt die KI"
+
+#: includes/class-diagnostic.php:665
+msgid "The page outline is hard for AI to follow"
+msgstr "Die Gliederung der Seite ist für KI schwer nachzuvollziehen"
+
+#: includes/class-diagnostic.php:666
+msgid "The key answer comes too late"
+msgstr "Die wichtigste Antwort kommt zu spät"
+
+#: includes/class-diagnostic.php:667
+msgid "Too little content for AI to quote"
+msgstr "Zu wenig Inhalt, den KI zitieren kann"
+
+#: includes/class-diagnostic.php:668
+msgid "This page looks out of date"
+msgstr "Diese Seite wirkt veraltet"
+
+#: includes/class-diagnostic.php:669
+msgid "AI cannot tell who wrote this page"
+msgstr "KI erkennt nicht, wer diese Seite geschrieben hat"
+
+#: includes/class-faq.php:57
+msgid "Frequently asked questions"
+msgstr "Häufige Fragen"
+
+#: includes/class-jobs.php:86
+msgid "Only public pages can be improved."
+msgstr "Nur öffentliche Seiten können verbessert werden."
+
+#: includes/class-jobs.php:354
+#: includes/class-jobs.php:407
+#: includes/class-rest.php:333
+#: includes/class-rest.php:345
+msgid "There is no new version for this page."
+msgstr "Für diese Seite gibt es keine neue Version."
+
+#: includes/class-jobs.php:364
+msgid "Your page today"
+msgstr "Ihre Seite heute"
+
+#: includes/class-jobs.php:365
+msgid "New version"
+msgstr "Neue Version"
+
+#: includes/class-jobs.php:398
+msgid "There is no older version to put back."
+msgstr "Es gibt keine alte Version zum Zurückholen."
+
+#: includes/class-llms-txt.php:55
+msgid "What we offer"
+msgstr "Unser Angebot"
+
+#: includes/class-llms-txt.php:57
+msgid "Key pages"
+msgstr "Wichtige Seiten"
+
+#: includes/class-llms-txt.php:58
+msgid "Latest articles"
+msgstr "Neueste Artikel"
+
+#: includes/class-log.php:78
+msgid "Website connected"
+msgstr "Website verbunden"
+
+#: includes/class-log.php:79
+msgid "Website disconnected"
+msgstr "Website getrennt"
+
+#: includes/class-log.php:80
+msgid "Score checked"
+msgstr "Punktzahl geprüft"
+
+#: includes/class-log.php:81
+msgid "Fix turned on"
+msgstr "Einstellung eingeschaltet"
+
+#: includes/class-log.php:82
+msgid "Fix turned off"
+msgstr "Einstellung ausgeschaltet"
+
+#: includes/class-log.php:83
+msgid "Settings saved"
+msgstr "Einstellungen gespeichert"
+
+#: includes/class-log.php:84
+msgid "Page sent to be improved"
+msgstr "Seite zum Verbessern gesendet"
+
+#: includes/class-log.php:85
+msgid "New page requested"
+msgstr "Neue Seite angefordert"
+
+#: includes/class-log.php:86
+msgid "Business details requested"
+msgstr "Firmendaten angefordert"
+
+#: includes/class-log.php:87
+msgid "Report on AI answers started"
+msgstr "Bericht über KI-Antworten gestartet"
+
+#: includes/class-log.php:88
+#: includes/class-log.php:89
+#: admin/src/index.js:1520
+msgid "New version published"
+msgstr "Neue Version veröffentlicht"
+
+#: includes/class-log.php:90
+msgid "New version declined"
+msgstr "Neue Version abgelehnt"
+
+#: includes/class-log.php:91
+msgid "Another version requested"
+msgstr "Andere Version angefordert"
+
+#: includes/class-log.php:92
+msgid "Old version put back"
+msgstr "Alte Version zurückgeholt"
+
+#: includes/class-plugin.php:99
+msgid "Open"
+msgstr "Öffnen"
+
+#: includes/class-plugin.php:109
+msgid "This website uses Wordsearch AI, run by Dyneoz LLC, to help AI tools understand its public pages. Wordsearch AI receives no data about visitors or customers. To measure its results, it counts on this website, without cookies or personal data, the pages read by AI tools and the visits that come from AI assistants."
+msgstr "Diese Website nutzt Wordsearch AI von Dyneoz LLC, damit KI-Tools ihre öffentlichen Seiten verstehen. Wordsearch AI erhält keine Daten über Besucher oder Kunden. Um seine Ergebnisse zu messen, zählt es auf dieser Website, ohne Cookies und ohne personenbezogene Daten, die von KI-Tools gelesenen Seiten und die Besuche, die von KI-Assistenten kommen."
+
+#. translators: 1: page title, 2: reason.
+#: includes/class-rest.php:318
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: includes/class-revisions.php:78
+msgid "This version would break your page, so we left your page as it is."
+msgstr "Diese Version würde Ihre Seite beschädigen. Wir haben nichts geändert."
+
+#: admin/src/index.js:221
+msgid "Get recommended by AI assistants"
+msgstr "Lassen Sie sich von KI-Assistenten empfehlen"
+
+#: admin/src/index.js:257
+msgid "Connect your site to check it from the outside, the way AI does. It is free. Your domain and your WordPress version are sent to Wordsearch AI."
+msgstr "Verbinden Sie Ihre Website, um sie von außen zu prüfen, so wie es die KI tut. Das ist kostenlos. Ihr Domain und Ihre WordPress-Version werden an Wordsearch AI übermittelt."
+
+#: admin/src/index.js:263
+msgid "See how AI sees you — free"
+msgstr "Sehen Sie, wie die KI Sie sieht — kostenlos"
+
+#: admin/src/index.js:267
+msgid "The button doesn't work? Use a key"
+msgstr "Der Knopf funktioniert nicht? Nutzen Sie einen Schlüssel"
+
+#: admin/src/index.js:279
+msgid "Key from your Wordsearch AI account"
+msgstr "Schlüssel aus Ihrem Wordsearch-AI-Konto"
+
+#: admin/src/index.js:295
+msgid "Use this key"
+msgstr "Diesen Schlüssel nutzen"
+
+#: admin/src/index.js:302
+msgid "Get a key"
+msgstr "Schlüssel holen"
+
+#: admin/src/index.js:347
+msgid "Poor"
+msgstr "Schwach"
+
+#: admin/src/index.js:349
+msgid "Good"
+msgstr "Gut"
+
+#: admin/src/index.js:351
+msgid "Needs work"
+msgstr "Verbesserungsbedarf"
+
+#: admin/src/index.js:400
+#: admin/src/index.js:440
+#: admin/src/index.js:445
+msgid "/ 100"
+msgstr "/ 100"
+
+#: admin/src/index.js:407
+msgid "Internal score"
+msgstr "Interner Wert"
+
+#: admin/src/index.js:434
+msgid "AI visibility index"
+msgstr "KI-Sichtbarkeitsindex"
+
+#: admin/src/index.js:450
+msgid "Your internal score shows whether your site is ready. To know whether AI recommends you, measure what it answers your customers."
+msgstr "Ihr interner Wert zeigt, ob Ihre Website bereit ist. Um zu wissen, ob KI Sie empfiehlt, messen Sie, was sie Ihren Kunden antwortet."
+
+#: admin/src/index.js:460
+msgid "Measure my visibility"
+msgstr "Meine Sichtbarkeit messen"
+
+#: admin/src/index.js:471
+msgid "External score: does AI name you?"
+msgstr "Externer Wert: Nennt KI Sie?"
+
+#: admin/src/index.js:484
+msgid "Not measured yet"
+msgstr "Noch nicht gemessen"
+
+#. translators: %d: percentage of customer questions where AI names the site.
+#: admin/src/index.js:487
+#, js-format
+msgid "%d%% of questions"
+msgstr "%d %% der Fragen"
+
+#: admin/src/index.js:497
+msgid "Internal score: is your site ready?"
+msgstr "Interner Wert: Ist Ihre Website bereit?"
+
+#. translators: %d: score from 0 to 100.
+#: admin/src/index.js:505
+#, js-format
+msgid "%d / 100"
+msgstr "%d / 100"
+
+#: admin/src/index.js:537
+msgid "Your webmaster or agency's email"
+msgstr "E-Mail Ihres Webmasters oder Ihrer Agentur"
+
+#: admin/src/index.js:541
+msgid "One more address that receives the reports on this website. Leave empty to remove it."
+msgstr "Eine weitere Adresse, die die Berichte zu dieser Website erhält. Leer lassen, um sie zu entfernen."
+
+#: admin/src/index.js:551
+#: admin/src/index.js:1216
+#: admin/src/index.js:2726
+msgid "Save"
+msgstr "Speichern"
+
+#: admin/src/index.js:555
+msgid "Saved."
+msgstr "Gespeichert."
+
+#: admin/src/index.js:569
+msgid "Connect"
+msgstr "Verbinden"
+
+#: admin/src/index.js:570
+#: admin/src/index.js:2721
+msgid "Your business"
+msgstr "Ihr Unternehmen"
+
+#: admin/src/index.js:571
+msgid "Your score"
+msgstr "Ihr Score"
+
+#: admin/src/index.js:576
+msgid "Setup progress"
+msgstr "Einrichtungsfortschritt"
+
+#: admin/src/index.js:655
+msgid "Business name"
+msgstr "Name des Unternehmens"
+
+#: admin/src/index.js:658
+msgid "What you do, in one or two sentences"
+msgstr "Was Sie tun, in ein oder zwei Sätzen"
+
+#: admin/src/index.js:666
+msgid "Your trade or industry"
+msgstr "Ihr Beruf oder Ihre Branche"
+
+#: admin/src/index.js:670
+msgid "Logo address (URL)"
+msgstr "Adresse des Logos (URL)"
+
+#: admin/src/index.js:678
+msgid "Your social pages, one address per line"
+msgstr "Ihre Social-Media-Seiten, eine Adresse pro Zeile"
+
+#: admin/src/index.js:694
+msgid "Towns or regions you serve, separated by commas"
+msgstr "Orte oder Regionen, die Sie bedienen, durch Kommas getrennt"
+
+#: admin/src/index.js:701
+msgid "Public email address"
+msgstr "Öffentliche E-Mail-Adresse"
+
+#: admin/src/index.js:707
+msgid "Your proofs"
+msgstr "Ihre Belege"
+
+#: admin/src/index.js:711
+msgid "Real figures, customer quotes and results you stand behind, one per line. For example: \"Over 1,200 boilers repaired since 2015.\" or \"Marie D., Lyon: they came within the hour.\" Rewritten pages use them, word for word, and never invent others."
+msgstr "Echte Zahlen, Kundenstimmen und Ergebnisse, zu denen Sie stehen, eine pro Zeile. Zum Beispiel: „Über 1.200 reparierte Heizkessel seit 2015.“ oder „Marie D., Lyon: Sie waren innerhalb einer Stunde da.“ Überarbeitete Seiten übernehmen sie wörtlich und erfinden nie andere."
+
+#: admin/src/index.js:719
+msgid "Phone"
+msgstr "Telefon"
+
+#: admin/src/index.js:721
+msgid "Customers can visit us"
+msgstr "Kunden können uns besuchen"
+
+#: admin/src/index.js:730
+msgid "Street"
+msgstr "Straße"
+
+#: admin/src/index.js:734
+msgid "Postcode"
+msgstr "Postleitzahl"
+
+#: admin/src/index.js:736
+msgid "City"
+msgstr "Ort"
+
+#: admin/src/index.js:739
+msgid "Country"
+msgstr "Land"
+
+#: admin/src/index.js:762
+msgid "See the details"
+msgstr "Details ansehen"
+
+#. translators: %d: score from 0 to 100.
+#: admin/src/index.js:790
+#, js-format
+msgid "Internal score: %d out of 100"
+msgstr "Interner Wert: %d von 100"
+
+#: admin/src/index.js:800
+msgid "Perfect internal score: your site is ready for AI."
+msgstr "Perfekter interner Wert: Ihre Website ist bereit für KI."
+
+#. translators: %d: average score for this sector.
+#: admin/src/index.js:811
+#, js-format
+msgid "Average for your sector: %d"
+msgstr "Durchschnitt Ihrer Branche: %d"
+
+#. translators: %d: top-10%% score for this sector.
+#: admin/src/index.js:820
+#, js-format
+msgid "Top 10%%: %d"
+msgstr "Top 10 %%: %d"
+
+#: admin/src/index.js:832
+msgid "Sector average"
+msgstr "Branchendurchschnitt"
+
+#: admin/src/index.js:840
+msgid "Top 10%"
+msgstr "Top 10 %"
+
+#. translators: %d: points gap to sector average.
+#: admin/src/index.js:850
+#, js-format
+msgid "You are %d points below the average — AI is recommending your competitors first."
+msgstr "Sie liegen %d Punkte unter dem Durchschnitt — die KI empfiehlt zuerst Ihre Mitbewerber."
+
+#. translators: %d: points gap to top 10%%.
+#: admin/src/index.js:866
+#, js-format
+msgid "You are %d points from the top 10%% — keep going."
+msgstr "Ihnen fehlen %d Punkte bis zu den Top 10 %% — weiter so."
+
+#: admin/src/index.js:879
+msgid "You are in the top 10%% of your sector."
+msgstr "Sie gehören zu den Top 10 %% Ihrer Branche."
+
+#: admin/src/index.js:890
+msgid "We are still checking your site from the outside. The score may change."
+msgstr "Wir prüfen Ihre Website noch von außen. Die Punktzahl kann sich ändern."
+
+#: admin/src/index.js:901
+msgid "Checking AI access…"
+msgstr "Prüfe den KI-Zugang…"
+
+#: admin/src/index.js:902
+msgid "Checking how AI tools are welcomed…"
+msgstr "Prüfe, wie KI-Tools empfangen werden…"
+
+#: admin/src/index.js:903
+msgid "Testing from outside your server…"
+msgstr "Test von außerhalb Ihres Servers…"
+
+#: admin/src/index.js:904
+msgid "Analyzing your page content…"
+msgstr "Seiteninhalt wird analysiert…"
+
+#: admin/src/index.js:905
+msgid "Checking how AI sees your business…"
+msgstr "Prüfe, wie KI Ihr Unternehmen sieht…"
+
+#. translators: 1: number of questions where AI names the site, 2: number of questions.
+#: admin/src/index.js:964
+#: admin/src/index.js:1973
+#, js-format
+msgid "AI names you on %1$d questions out of %2$d"
+msgstr "Die KI nennt Sie bei %1$d von %2$d Fragen"
+
+#: admin/src/index.js:980
+msgid "Without this check, you have no idea whether AI assistants can find and recommend your site. It takes 30 seconds."
+msgstr "Ohne diese Prüfung wissen Sie nicht, ob KI-Assistenten Ihre Website finden und empfehlen können. Es dauert 30 Sekunden."
+
+#: admin/src/index.js:1011
+msgid "Check again"
+msgstr "Erneut prüfen"
+
+#: admin/src/index.js:1012
+msgid "Check my site"
+msgstr "Meine Website prüfen"
+
+#: admin/src/index.js:1022
+msgid "To fix"
+msgstr "Zu beheben"
+
+#: admin/src/index.js:1028
+msgid "Already in place"
+msgstr "Bereits erledigt"
+
+#: admin/src/index.js:1053
+msgid "Not checked"
+msgstr "Nicht geprüft"
+
+#: admin/src/index.js:1075
+msgid "Open the setting"
+msgstr "Einstellung öffnen"
+
+#: admin/src/index.js:1103
+msgid "Fix it"
+msgstr "Beheben"
+
+#: admin/src/index.js:1139
+msgid "Turn a fix off and your site is exactly as it was."
+msgstr "Schalten Sie eine Einstellung aus, und Ihre Website ist genau wie vorher."
+
+#: admin/src/index.js:1148
+#: admin/src/index.js:1162
+msgid "Open your site to AI assistants"
+msgstr "Öffnen Sie Ihre Website für KI-Assistenten"
+
+#: admin/src/index.js:1154
+msgid "Your site already has its own access file. We never change it. Ask your webmaster to add these lines:"
+msgstr "Ihre Website hat bereits eine eigene Zugriffsdatei. Wir ändern sie nie. Bitten Sie Ihren Webmaster, diese Zeilen hinzuzufügen:"
+
+#: admin/src/index.js:1166
+msgid "Lets ChatGPT, Perplexity and Google AI visit your site."
+msgstr "Lässt ChatGPT, Perplexity und die KI von Google Ihre Website besuchen."
+
+#: admin/src/index.js:1175
+msgid "Lines to add"
+msgstr "Hinzuzufügende Zeilen"
+
+#: admin/src/index.js:1187
+msgid "Create your AI introduction file"
+msgstr "Erstellen Sie Ihre KI-Vorstellungsdatei"
+
+#: admin/src/index.js:1191
+msgid "Publishes a short introduction of your business for AI assistants."
+msgstr "Veröffentlicht eine kurze Vorstellung Ihres Unternehmens für KI-Assistenten."
+
+#: admin/src/index.js:1198
+msgid "Introduction text"
+msgstr "Vorstellungstext"
+
+#: admin/src/index.js:1233
+msgid "Back to the automatic text"
+msgstr "Zurück zum automatischen Text"
+
+#: admin/src/index.js:1243
+msgid "Tell AI your business identity"
+msgstr "Teilen Sie der KI Ihre Unternehmensidentität mit"
+
+#. translators: %s: name of an SEO plugin.
+#: admin/src/index.js:1250
+#, js-format
+msgid "Completes the business details already published by %s."
+msgstr "Ergänzt die bereits von %s veröffentlichten Unternehmensangaben."
+
+#: admin/src/index.js:1256
+msgid "Tells AI your business name, type and location, without changing what visitors see."
+msgstr "Teilt der KI Name, Art und Standort Ihres Unternehmens mit, ohne dass sich für Besucher etwas ändert."
+
+#: admin/src/index.js:1264
+msgid "Add authorship to your articles"
+msgstr "Fügen Sie Ihren Artikeln eine Autorenangabe hinzu"
+
+#: admin/src/index.js:1268
+msgid "Helps AI trust and credit your articles."
+msgstr "Hilft der KI, Ihren Artikeln zu vertrauen und sie Ihnen zuzuordnen."
+
+#: admin/src/index.js:1277
+msgid "Tell search engines about changes right away"
+msgstr "Suchmaschinen sofort über Änderungen informieren"
+
+#: admin/src/index.js:1281
+msgid "When you publish or update a page, Bing and the AI assistants that rely on it hear about it within minutes, not weeks."
+msgstr "Wenn Sie eine Seite veröffentlichen oder ändern, erfahren Bing und die KI-Assistenten, die darauf aufbauen, es in wenigen Minuten statt in Wochen."
+
+#. translators: %d: points gained.
+#: admin/src/index.js:1301
+#, js-format
+msgid "+%d pts"
+msgstr "+%d Pkt."
+
+#. translators: %d: new score.
+#: admin/src/index.js:1307
+#, js-format
+msgid "Your score is now %d"
+msgstr "Ihr Score beträgt jetzt %d"
+
+#. translators: %d: number of consecutive days.
+#: admin/src/index.js:1335
+#, js-format
+msgid "%d day streak"
+msgstr "%d Tage in Folge"
+
+#: admin/src/index.js:1338
+msgid "First visit today"
+msgstr "Erster Besuch heute"
+
+#: admin/src/index.js:1360
+msgid "No rewrites left — get more"
+msgstr "Keine Umschreibungen mehr — mehr erhalten"
+
+#. translators: %d: number of rewrites remaining.
+#: admin/src/index.js:1363
+#, js-format
+msgid "%d rewrite left"
+msgid_plural "%d rewrites left"
+msgstr[0] "%d Umschreibung übrig"
+msgstr[1] "%d Umschreibungen übrig"
+
+#: admin/src/index.js:1379
+msgid "Plans and prices"
+msgstr "Tarife und Preise"
+
+#: admin/src/index.js:1405
+msgid "Back to my pages"
+msgstr "Zurück zu meinen Seiten"
+
+#: admin/src/index.js:1434
+msgid "Before and after"
+msgstr "Vorher und nachher"
+
+#: admin/src/index.js:1442
+msgid "Check these sentences"
+msgstr "Prüfen Sie diese Sätze"
+
+#: admin/src/index.js:1448
+msgid "We are not sure they are true. Tick each one that is."
+msgstr "Wir sind nicht sicher, ob sie stimmen. Haken Sie alle an, die stimmen."
+
+#: admin/src/index.js:1477
+msgid "Publish this version"
+msgstr "Diese Version veröffentlichen"
+
+#: admin/src/index.js:1481
+msgid "Edit it first"
+msgstr "Erst bearbeiten"
+
+#: admin/src/index.js:1490
+msgid "Try another version (free, once)"
+msgstr "Andere Version versuchen (einmal gratis)"
+
+#: admin/src/index.js:1501
+msgid "Keep my page as it is"
+msgstr "Meine Seite so lassen"
+
+#: admin/src/index.js:1505
+msgid "You can put the old version back at any time."
+msgstr "Sie können die alte Version jederzeit zurückholen."
+
+#: admin/src/index.js:1516
+msgid "We are working on it. It takes about 2 minutes."
+msgstr "Wir arbeiten daran. Das dauert etwa 2 Minuten."
+
+#: admin/src/index.js:1521
+msgid "It didn't work. This page wasn't counted: you can try again."
+msgstr "Das hat nicht geklappt. Diese Seite wurde nicht gezählt: Sie können es erneut versuchen."
+
+#: admin/src/index.js:1542
+msgid "Check your site first."
+msgstr "Prüfen Sie zuerst Ihre Website."
+
+#: admin/src/index.js:1568
+msgid "Pages quoted by AI give precise figures and real customer words. Add your proofs in Settings, under \"Your business\", before improving your pages."
+msgstr "Seiten, die KI zitiert, nennen genaue Zahlen und echte Kundenstimmen. Fügen Sie Ihre Belege unter Einstellungen, Abschnitt „Ihr Unternehmen“, hinzu, bevor Sie Ihre Seiten verbessern."
+
+#: admin/src/index.js:1577
+msgid "Choose pages. We rewrite them so AI can quote them, and nothing changes until you approve. Their public text and your business details are sent to Wordsearch AI."
+msgstr "Wählen Sie Seiten aus. Wir schreiben sie um, damit die KI sie zitieren kann. Nichts ändert sich, bis Sie zustimmen. Ihre öffentlichen Texte und Ihre Unternehmensdaten werden an Wordsearch AI übermittelt."
+
+#: admin/src/index.js:1591
+msgid "Improve the chosen pages"
+msgstr "Gewählte Seiten verbessern"
+
+#. translators: %d: number of pages with a low score.
+#: admin/src/index.js:1603
+#, js-format
+msgid "%d of your pages scores under 60 — AI assistants are ignoring it. Connect to rewrite it in one click."
+msgid_plural "%d of your pages score under 60 — AI assistants are ignoring them. Connect to rewrite them in one click."
+msgstr[0] "%d Ihrer Seiten hat einen Score unter 60 — KI-Assistenten ignorieren sie. Verbinden Sie sich, um sie mit einem Klick umzuschreiben."
+msgstr[1] "%d Ihrer Seiten haben einen Score unter 60 — KI-Assistenten ignorieren sie. Verbinden Sie sich, um sie mit einem Klick umzuschreiben."
+
+#: admin/src/index.js:1618
+msgid "No pages were found on your site."
+msgstr "Es wurden keine Seiten auf Ihrer Website gefunden."
+
+#: admin/src/index.js:1628
+msgid "(no title)"
+msgstr "(ohne Titel)"
+
+#: admin/src/index.js:1663
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: admin/src/index.js:1672
+msgid "View"
+msgstr "Ansehen"
+
+#: admin/src/index.js:1694
+msgid "See the new version"
+msgstr "Neue Version ansehen"
+
+#: admin/src/index.js:1714
+msgid "Put the old version back"
+msgstr "Alte Version zurückholen"
+
+#. translators: %s: name of a page builder.
+#: admin/src/index.js:1725
+#, js-format
+msgid "This page was built with %s. We can't rework it yet."
+msgstr "Diese Seite wurde mit %s erstellt. Wir können sie noch nicht überarbeiten."
+
+#: admin/src/index.js:1752
+msgid "We are writing it. It takes about 2 minutes."
+msgstr "Wir schreiben sie. Das dauert etwa 2 Minuten."
+
+#: admin/src/index.js:1756
+msgid "Draft ready. Read it before publishing."
+msgstr "Entwurf fertig. Lesen Sie ihn vor der Veröffentlichung."
+
+#: admin/src/index.js:1760
+msgid "Published"
+msgstr "Veröffentlicht"
+
+#: admin/src/index.js:1774
+msgid "Check these sentences: we are not sure they are true."
+msgstr "Prüfen Sie diese Sätze: Wir sind nicht sicher, ob sie stimmen."
+
+#: admin/src/index.js:1793
+msgid "Open the page"
+msgstr "Seite öffnen"
+
+#: admin/src/index.js:1828
+msgid "We write a page from what your site already says. It stays a draft until you publish it."
+msgstr "Wir schreiben eine Seite aus dem, was Ihre Website schon sagt. Sie bleibt ein Entwurf, bis Sie sie veröffentlichen."
+
+#. translators: %d: number of pages.
+#: admin/src/index.js:1837
+#, js-format
+msgid "You can ask for %d new page."
+msgid_plural "You can ask for %d new pages."
+msgstr[0] "Sie können %d neue Seite anfordern."
+msgstr[1] "Sie können %d neue Seiten anfordern."
+
+#: admin/src/index.js:1851
+msgid "Questions where AI never names you"
+msgstr "Fragen, bei denen die KI Sie nie nennt"
+
+#: admin/src/index.js:1857
+msgid "Your competitors answer these questions — AI recommends them. Write these pages to close the gap."
+msgstr "Ihre Mitbewerber beantworten diese Fragen — die KI empfiehlt sie. Schreiben Sie diese Seiten, um aufzuholen."
+
+#: admin/src/index.js:1870
+#: admin/src/index.js:1908
+msgid "Write this page"
+msgstr "Diese Seite schreiben"
+
+#: admin/src/index.js:1875
+msgid "Write"
+msgstr "Schreiben"
+
+#: admin/src/index.js:1892
+msgid "Write a page on a custom topic"
+msgstr "Eine Seite zu einem eigenen Thema schreiben"
+
+#: admin/src/index.js:1924
+msgid "Questions your customers could ask, one per line (50 at most)"
+msgstr "Fragen, die Ihre Kunden stellen könnten, eine pro Zeile (höchstens 50)"
+
+#: admin/src/index.js:1928
+msgid "They stay the same after the first report, so that you can compare."
+msgstr "Nach dem ersten Bericht bleiben sie gleich, damit Sie vergleichen können."
+
+#: admin/src/index.js:1950
+msgid "Ask AI these questions"
+msgstr "Der KI diese Fragen stellen"
+
+#: admin/src/index.js:1988
+msgid "Next check"
+msgstr "Nächste Prüfung"
+
+#: admin/src/index.js:2071
+msgid "Is AI naming you when customers ask?"
+msgstr "Nennt die KI Sie, wenn Kunden fragen?"
+
+#: admin/src/index.js:2077
+msgid "Connect to see which questions name you — and which ones send your customers to competitors instead."
+msgstr "Verbinden Sie sich, um zu sehen, welche Fragen Sie nennen — und welche Ihre Kunden zu Mitbewerbern schicken."
+
+#: admin/src/index.js:2099
+msgid "We ask several AI tools the questions your customers could ask, and see whether they name you."
+msgstr "Wir stellen mehreren KI-Diensten die Fragen, die Ihre Kunden stellen könnten, und sehen, ob sie Sie nennen."
+
+#: admin/src/index.js:2108
+msgid "We are asking the questions. It can take 30 minutes: we will email you."
+msgstr "Wir stellen die Fragen. Das kann 30 Minuten dauern: Wir schreiben Ihnen eine E-Mail."
+
+#: admin/src/index.js:2112
+msgid "We are reading your site to prepare the questions. It takes about 2 minutes."
+msgstr "Wir lesen Ihre Website, um die Fragen vorzubereiten. Das dauert etwa 2 Minuten."
+
+#. translators: %s: time of the last score refresh.
+#: admin/src/index.js:2126
+#, js-format
+msgid "Score updated at %s"
+msgstr "Score aktualisiert um %s"
+
+#: admin/src/index.js:2144
+msgid "We read your public pages and write 50 questions. You can change them before they are asked."
+msgstr "Wir lesen Ihre öffentlichen Seiten und schreiben 50 Fragen. Sie können sie vorher ändern."
+
+#: admin/src/index.js:2154
+msgid "Prepare my questions"
+msgstr "Meine Fragen vorbereiten"
+
+#: admin/src/index.js:2171
+msgid "Get credits →"
+msgstr "Credits erwerben →"
+
+#: admin/src/index.js:2182
+msgid "Check again now"
+msgstr "Jetzt erneut prüfen"
+
+#. translators: %s: list of websites.
+#: admin/src/index.js:2192
+#, js-format
+msgid "Competitors AI cites most: %s"
+msgstr "Von der KI am häufigsten genannte Mitbewerber: %s"
+
+#: admin/src/index.js:2202
+msgid "AI answers change from one try to the next, and from one person to another. Look at the trend, not at one answer."
+msgstr "KI-Antworten ändern sich von Versuch zu Versuch und von Person zu Person. Achten Sie auf die Entwicklung, nicht auf eine einzelne Antwort."
+
+#: admin/src/index.js:2213
+msgid "You're named"
+msgstr "Sie werden genannt"
+
+#: admin/src/index.js:2217
+msgid "You're missing"
+msgstr "Sie fehlen"
+
+#: admin/src/index.js:2237
+msgid "Create your listing, or complete it: services, area, hours, photos."
+msgstr "Erstellen oder vervollständigen Sie Ihren Eintrag: Leistungen, Gebiet, Öffnungszeiten, Fotos."
+
+#: admin/src/index.js:2242
+msgid "Ask your happy customers to leave a review there."
+msgstr "Bitten Sie zufriedene Kunden, dort eine Bewertung abzugeben."
+
+#: admin/src/index.js:2247
+msgid "Answer people's questions there under your own name. Help first, never advertise."
+msgstr "Beantworten Sie dort Fragen unter Ihrem eigenen Namen. Erst helfen, nie werben."
+
+#: admin/src/index.js:2252
+msgid "Publish a short video that answers the question."
+msgstr "Veröffentlichen Sie ein kurzes Video, das die Frage beantwortet."
+
+#: admin/src/index.js:2257
+msgid "Only if your business is well known: add facts with their sources, never promotional text."
+msgstr "Nur wenn Ihr Unternehmen bekannt ist: Fakten mit Quellen ergänzen, nie Werbetext."
+
+#: admin/src/index.js:2262
+msgid "Keep your page complete and share useful answers there."
+msgstr "Halten Sie Ihre Seite vollständig und teilen Sie dort nützliche Antworten."
+
+#: admin/src/index.js:2267
+msgid "Ask the author to add you. Give a real reason: a fact, a price, a customer story."
+msgstr "Bitten Sie den Autor, Sie aufzunehmen. Nennen Sie einen echten Grund: eine Tatsache, einen Preis, eine Kundengeschichte."
+
+#: admin/src/index.js:2295
+msgid "Where to appear"
+msgstr "Wo Sie präsent sein sollten"
+
+#: admin/src/index.js:2297
+msgid "When AI doesn't name you, it relies on these sites. Being present on them gives you more chances to be named next time."
+msgstr "Wenn KI Sie nicht nennt, stützt sie sich auf diese Websites. Wer dort präsent ist, hat beim nächsten Mal bessere Chancen, genannt zu werden."
+
+#. translators: %d: number of questions.
+#: admin/src/index.js:2316
+#, js-format
+msgid "%d question"
+msgid_plural "%d questions"
+msgstr[0] "%d Frage"
+msgstr[1] "%d Fragen"
+
+#: admin/src/index.js:2329
+msgid "Pages cited:"
+msgstr "Zitierte Seiten:"
+
+#. translators: %s: change in percent, with its sign, compared with the 30 days before.
+#: admin/src/index.js:2365
+#, js-format
+msgid "(%s%% vs the 30 days before)"
+msgstr "(%s %% gegenüber den 30 Tagen davor)"
+
+#: admin/src/index.js:2380
+msgid "AI visits, last 30 days"
+msgstr "KI-Besuche, letzte 30 Tage"
+
+#: admin/src/index.js:2383
+msgid "No AI visit counted yet. Counting started when this version was installed; the first numbers can take a few days."
+msgstr "Noch kein KI-Besuch gezählt. Die Zählung begann mit der Installation dieser Version; die ersten Zahlen können einige Tage dauern."
+
+#. translators: %d: number of pages read.
+#: admin/src/index.js:2393
+#, js-format
+msgid "AI tools read %d page of your site."
+msgid_plural "AI tools read %d pages of your site."
+msgstr[0] "KI-Tools haben %d Seite Ihrer Website gelesen."
+msgstr[1] "KI-Tools haben %d Seiten Ihrer Website gelesen."
+
+#. translators: %d: number of visitors.
+#: admin/src/index.js:2417
+#, js-format
+msgid "AI assistants sent you %d visitor."
+msgid_plural "AI assistants sent you %d visitors."
+msgstr[0] "KI-Assistenten haben Ihnen %d Besucher geschickt."
+msgstr[1] "KI-Assistenten haben Ihnen %d Besucher geschickt."
+
+#: admin/src/index.js:2440
+msgid "Pages AI cares about most"
+msgstr "Seiten, die KI am meisten interessieren"
+
+#: admin/src/index.js:2458
+msgid "Counted on your site only, without cookies or personal data. Pages served by a cache plugin may be missed, so the real numbers can be higher."
+msgstr "Nur auf Ihrer Website gezählt, ohne Cookies und ohne personenbezogene Daten. Seiten, die ein Cache-Plugin ausliefert, können fehlen – die echten Zahlen können also höher sein."
+
+#: admin/src/index.js:2480
+msgid "names you"
+msgstr "nennt Sie"
+
+#: admin/src/index.js:2481
+msgid "doesn't name you"
+msgstr "nennt Sie nicht"
+
+#. translators: %d: position among the sources of an answer.
+#: admin/src/index.js:2485
+#, js-format
+msgid "source number %d"
+msgstr "Quelle Nummer %d"
+
+#: admin/src/index.js:2491
+msgid "Sources:"
+msgstr "Quellen:"
+
+#. translators: %d: number of points lost.
+#: admin/src/index.js:2529
+#, js-format
+msgid "Your AI ranking dropped %d points — act before competitors pull further ahead."
+msgstr "Ihr KI-Ranking ist um %d Punkte gefallen — handeln Sie, bevor Mitbewerber weiter vorziehen."
+
+#: admin/src/index.js:2551
+msgid "What you sell"
+msgstr "Was Sie verkaufen"
+
+#: admin/src/index.js:2555
+msgid "Service or product"
+msgstr "Leistung oder Produkt"
+
+#: admin/src/index.js:2565
+msgid "Details or price"
+msgstr "Details oder Preis"
+
+#: admin/src/index.js:2581
+#: admin/src/index.js:2586
+msgid "Remove"
+msgstr "Entfernen"
+
+#: admin/src/index.js:2583
+msgid "this service"
+msgstr "diesen Dienst"
+
+#: admin/src/index.js:2596
+msgid "Add a service"
+msgstr "Leistung hinzufügen"
+
+#: admin/src/index.js:2605
+msgid "Monday"
+msgstr "Montag"
+
+#: admin/src/index.js:2606
+msgid "Tuesday"
+msgstr "Dienstag"
+
+#: admin/src/index.js:2607
+msgid "Wednesday"
+msgstr "Mittwoch"
+
+#: admin/src/index.js:2608
+msgid "Thursday"
+msgstr "Donnerstag"
+
+#: admin/src/index.js:2609
+msgid "Friday"
+msgstr "Freitag"
+
+#: admin/src/index.js:2610
+msgid "Saturday"
+msgstr "Samstag"
+
+#: admin/src/index.js:2611
+msgid "Sunday"
+msgstr "Sonntag"
+
+#: admin/src/index.js:2615
+msgid "Opening hours"
+msgstr "Öffnungszeiten"
+
+#: admin/src/index.js:2617
+msgid "Example: 09:00–12:00, 14:00–18:00. Leave closed days empty."
+msgstr "Beispiel: 09:00–12:00, 14:00–18:00. Lassen Sie Ruhetage leer."
+
+#: admin/src/index.js:2651
+msgid "We are reading your site. It takes about 2 minutes."
+msgstr "Wir lesen Ihre Website. Das dauert etwa 2 Minuten."
+
+#: admin/src/index.js:2662
+msgid "We couldn't read your site. This wasn't counted: you can try again."
+msgstr "Wir konnten Ihre Website nicht lesen. Das wurde nicht gezählt: Sie können es erneut versuchen."
+
+#: admin/src/index.js:2670
+msgid "We filled in the form from your site. Check each line, then save. Nothing is public before that."
+msgstr "Wir haben das Formular anhand Ihrer Website ausgefüllt. Prüfen Sie jede Zeile und speichern Sie. Vorher ist nichts öffentlich."
+
+#: admin/src/index.js:2678
+msgid "We can read your public pages and fill in this form for you."
+msgstr "Wir können Ihre öffentlichen Seiten lesen und dieses Formular für Sie ausfüllen."
+
+#: admin/src/index.js:2687
+msgid "Fill it in for me"
+msgstr "Für mich ausfüllen"
+
+#: admin/src/index.js:2698
+msgid "Connection"
+msgstr "Verbindung"
+
+#. translators: %s: email address.
+#: admin/src/index.js:2703
+#, js-format
+msgid "Connected to the account %s."
+msgstr "Verbunden mit dem Konto %s."
+
+#: admin/src/index.js:2714
+msgid "Disconnect"
+msgstr "Trennen"
+
+#: admin/src/index.js:2729
+msgid "Your data"
+msgstr "Ihre Daten"
+
+#: admin/src/index.js:2731
+msgid "Delete everything when I delete the plugin"
+msgstr "Alles löschen, wenn ich das Plugin lösche"
+
+#: admin/src/index.js:2742
+msgid "Activity log"
+msgstr "Aktivitätsprotokoll"
+
+#: admin/src/index.js:2769
+msgid "Nothing yet."
+msgstr "Noch nichts."
+
+#: admin/src/index.js:2799
+msgid "Is AI recommending you to your customers?"
+msgstr "Empfiehlt die KI Sie Ihren Kunden?"
+
+#: admin/src/index.js:2805
+msgid "Connect your site to check it from the outside, the way ChatGPT and Perplexity do. Free, takes 30 seconds."
+msgstr "Verbinden Sie Ihre Website, um sie von außen zu prüfen, so wie ChatGPT und Perplexity es tun. Kostenlos, dauert 30 Sekunden."
+
+#: admin/src/index.js:2815
+msgid "Continue without connecting"
+msgstr "Ohne Verbindung fortfahren"
+
+#: admin/src/index.js:2827
+msgid "Tell AI who you are"
+msgstr "Sagen Sie der KI, wer Sie sind"
+
+#: admin/src/index.js:2829
+msgid "This takes 2 minutes. It is used to generate every improvement."
+msgstr "Das dauert 2 Minuten. Es wird verwendet, um jede Verbesserung zu generieren."
+
+#: admin/src/index.js:2836
+msgid "Get my score"
+msgstr "Meinen Score abrufen"
+
+#: admin/src/index.js:2853
+msgid "Good start — you are ahead of most sites. Apply the last fixes to reach the top 10%% of your sector."
+msgstr "Guter Start — Sie sind besser als die meisten Websites. Wenden Sie die letzten Korrekturen an, um in die Top 10 %% Ihrer Branche zu kommen."
+
+#. translators: %d: points left before 100.
+#: admin/src/index.js:2861
+#, js-format
+msgid "You are leaving %d points on the table. Each fix below takes one click and directly raises what AI reads about you."
+msgstr "Sie verschenken %d Punkte. Jede Korrektur unten erfordert einen Klick und verbessert direkt, was die KI über Sie liest."
+
+#: admin/src/index.js:2868
+msgid "AI is currently not recommending your site. Without these fixes, ChatGPT and Perplexity will keep sending your customers to competitors."
+msgstr "Die KI empfiehlt Ihre Website derzeit nicht. Ohne diese Korrekturen werden ChatGPT und Perplexity Ihre Kunden weiterhin zu Mitbewerbern schicken."
+
+#: admin/src/index.js:2882
+msgid "Apply all fixes now"
+msgstr "Alle Korrekturen jetzt anwenden"
+
+#: admin/src/index.js:2889
+msgid "I will do it later"
+msgstr "Ich mache es später"
+
+#: admin/src/index.js:2894
+msgid "Checking your site…"
+msgstr "Ihre Website wird geprüft…"
+
+#: admin/src/index.js:2907
+msgid "The connection didn't work. Try again."
+msgstr "Die Verbindung hat nicht geklappt. Versuchen Sie es erneut."
+
+#: admin/src/index.js:3026
+msgid "My score"
+msgstr "Meine Punktzahl"
+
+#: admin/src/index.js:3033
+msgid "Basic fixes"
+msgstr "Grundeinstellungen"
+
+#: admin/src/index.js:3040
+msgid "My pages"
+msgstr "Meine Seiten"
+
+#: admin/src/index.js:3045
+msgid "New pages"
+msgstr "Neue Seiten"
+
+#: admin/src/index.js:3046
+msgid "AI answers"
+msgstr "KI-Antworten"
+
+#: admin/src/index.js:3047
+msgid "AI visits"
+msgstr "KI-Besuche"
+
+#: admin/src/index.js:3048
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: blocks/faq/index.js:38
+msgid "This version is not live yet. Save it to publish it."
+msgstr "Diese Version ist noch nicht online. Speichern Sie sie, um sie zu veröffentlichen."
+
+#. translators: %s: sentences.
+#: blocks/faq/index.js:45
+#, js-format
+msgid "Check these sentences: %s"
+msgstr "Prüfen Sie diese Sätze: %s"
+
+#: blocks/faq/block.json
+msgctxt "block title"
+msgid "Wordsearch AI FAQ"
+msgstr "Wordsearch AI FAQ"
+
+#: blocks/faq/block.json
+msgctxt "block description"
+msgid "Questions and answers that AI tools can quote."
+msgstr "Fragen und Antworten, die KI zitieren kann."
